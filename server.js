@@ -15,6 +15,7 @@ app.use(express.json())
 app.use('/api/auth', require('./routes/auth'))
 app.use('/api/transactions', require('./routes/transactions'))
 app.use('/api/categories', require('./routes/categories'))
+app.use('/api/goals',require('./routes/goals'))
 
 // Test route
 app.get('/', (req, res) => {
